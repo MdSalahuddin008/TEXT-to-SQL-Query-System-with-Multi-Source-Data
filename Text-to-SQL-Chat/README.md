@@ -1,5 +1,5 @@
 # Text-to-SQL Query System with Multi-Source Data
-### Project Demo Video: [Youtube video link](https://youtu.be/NpuQf5pdtqY)
+### 
 ## Project Overview
 
 This project implements a Text-to-SQL Query System that can convert natural language queries into SQL queries to retrieve data from multiple sources, including a MySQL database and CSV files. The system uses Langchain, Flask, and Python to create an intelligent agent that can understand and process queries for different data sources.
